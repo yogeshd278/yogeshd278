@@ -59,6 +59,14 @@ The goal is to make security analysis simple, automated, and part of the develop
 
 ---
 
+## 📊 GitHub Stats
+
+![Priyanshu's GitHub stats](https://github-readme-stats.vercel.app/api?username=priyanshud847&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshud847&layout=compact&theme=tokyonight)
+
+---
+
 ## 🤝 Open Source & Collaboration
 
 I'm interested in collaborating on:
