@@ -61,7 +61,7 @@ The goal is to make security analysis simple, automated, and part of the develop
 
 ## 📊 GitHub Stats
 
-![Priyanshu's GitHub stats](https://github-readme-stats.vercel.app/api?username=yogeshd278&show_icons=true&theme=tokyonight)
+![Yogesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=yogeshd278&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yogeshd278&layout=compact&theme=tokyonight)
 
